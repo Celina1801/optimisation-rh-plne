@@ -1,0 +1,6 @@
+streamlit>=1.30
+pandas>=2.1
+numpy>=1.26
+pulp>=3.2
+plotly>=5.20
+openpyxl>=3.1
